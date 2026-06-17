@@ -1,0 +1,20 @@
+.catalog-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.catalog-page__deactivate {
+  background: none;
+  border: 1px solid var(--color-danger);
+  color: var(--color-danger);
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.catalog-page__deactivate:hover {
+  background: var(--color-danger);
+  color: var(--color-bone);
+}

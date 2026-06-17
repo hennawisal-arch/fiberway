@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: fibreway-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false # set manually in Render dashboard after creating MongoDB Atlas cluster
+      - key: JWT_SECRET
+        generateValue: true # Render will generate a strong random secret
+      - key: CLIENT_ORIGIN
+        sync: false # set manually once you know your frontend's deployed URL

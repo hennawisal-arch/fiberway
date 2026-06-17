@@ -1,0 +1,52 @@
+.team-section {
+  background: var(--color-linen);
+  padding: 72px 0;
+}
+
+.team-section h2 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.team-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.team-section__card {
+  background: var(--color-bone);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  text-align: center;
+}
+
+.team-section__avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--color-olive);
+  color: var(--color-bone);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin: 0 auto 16px;
+}
+
+.team-section__card h4 {
+  font-size: 1.02rem;
+  margin-bottom: 4px;
+}
+
+.team-section__card span {
+  font-size: 0.85rem;
+  color: var(--color-clay);
+}
+
+@media (max-width: 860px) {
+  .team-section__grid {
+    grid-template-columns: 1fr;
+  }
+}

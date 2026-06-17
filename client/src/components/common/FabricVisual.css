@@ -1,0 +1,19 @@
+.fabric-visual {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-linen);
+}
+
+.fabric-visual svg {
+  width: 100%;
+  height: 100%;
+}
+
+.fabric-visual--photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

@@ -1,0 +1,38 @@
+.values-section {
+  padding: 72px 0;
+}
+
+.values-section h2 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.values-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.values-section__card {
+  border-left: 3px solid var(--color-sage);
+  padding-left: 20px;
+}
+
+.values-section__card h3 {
+  font-size: 1.1rem;
+  color: var(--color-olive-dark);
+  margin-bottom: 10px;
+}
+
+.values-section__card p {
+  font-size: 0.92rem;
+  color: #5c5848;
+}
+
+@media (max-width: 860px) {
+  .values-section__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

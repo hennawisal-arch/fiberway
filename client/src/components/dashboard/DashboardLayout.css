@@ -1,0 +1,14 @@
+.dash-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--color-linen);
+}
+
+.dash-layout__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.dash-layout__body {
+  padding: 28px 32px;
+}

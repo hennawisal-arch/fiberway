@@ -1,0 +1,49 @@
+.services-banner {
+  background: var(--color-olive-dark);
+  padding: 72px 0;
+  color: var(--color-bone);
+}
+
+.services-banner__inner {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.services-banner__eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-clay-light);
+}
+
+.services-banner__copy h1 {
+  color: var(--color-bone);
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  margin: 14px 0 16px;
+}
+
+.services-banner__copy p {
+  color: var(--color-sage-light);
+  max-width: 540px;
+  font-size: 1.02rem;
+}
+
+.services-banner__visual {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lift);
+}
+
+@media (max-width: 860px) {
+  .services-banner__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .services-banner__visual {
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,15 @@
+.contact-page {
+  padding: 72px 0 100px;
+}
+
+.contact-page__inner {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 64px;
+}
+
+@media (max-width: 860px) {
+  .contact-page__inner {
+    grid-template-columns: 1fr;
+  }
+}

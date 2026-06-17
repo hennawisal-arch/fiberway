@@ -1,0 +1,35 @@
+.stat-card {
+  background: var(--color-bone);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-card__label {
+  font-size: 0.78rem;
+  color: #6b6759;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.stat-card__value {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  color: var(--color-olive-dark);
+}
+
+.stat-card__trend {
+  font-size: 0.78rem;
+  color: var(--color-success);
+}
+
+.stat-card--clay .stat-card__value {
+  color: var(--color-clay);
+}
+
+.stat-card--sage .stat-card__value {
+  color: var(--color-olive);
+}

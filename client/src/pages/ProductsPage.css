@@ -1,0 +1,25 @@
+.products-page {
+  padding: 64px 0 88px;
+}
+
+.products-page__heading {
+  margin-bottom: 32px;
+  max-width: 640px;
+}
+
+.products-page__eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-clay);
+}
+
+.products-page__heading h1 {
+  font-size: clamp(1.9rem, 3.6vw, 2.5rem);
+  margin: 12px 0 10px;
+}
+
+.products-page__heading p {
+  color: #5c5848;
+}

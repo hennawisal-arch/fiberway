@@ -1,0 +1,57 @@
+.process-section {
+  padding: 80px 0;
+  background: var(--color-bone);
+}
+
+.process-section__heading {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 48px;
+}
+
+.process-section__eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-clay);
+}
+
+.process-section__heading h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  margin: 12px 0 14px;
+}
+
+.process-section__heading p {
+  color: #5c5848;
+}
+
+.process-section__tracker {
+  margin-bottom: 56px;
+  padding: 24px;
+  background: var(--color-linen);
+  border-radius: var(--radius-lg);
+}
+
+.process-section__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+.process-section__grid h4 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  color: var(--color-olive);
+}
+
+.process-section__grid p {
+  font-size: 0.88rem;
+  color: #5c5848;
+}
+
+@media (max-width: 900px) {
+  .process-section__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

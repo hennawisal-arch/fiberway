@@ -1,0 +1,11 @@
+.buyer-overview__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+@media (max-width: 800px) {
+  .buyer-overview__stats {
+    grid-template-columns: 1fr;
+  }
+}

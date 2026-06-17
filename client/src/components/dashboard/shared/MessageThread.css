@@ -1,0 +1,89 @@
+.message-thread {
+  background: var(--color-bone);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  height: 480px;
+}
+
+.message-thread__list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.message-thread__empty {
+  color: #8a8470;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+.message-thread__bubble {
+  max-width: 72%;
+  background: var(--color-linen);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  align-self: flex-start;
+}
+
+.message-thread__bubble.is-mine {
+  align-self: flex-end;
+  background: var(--color-olive);
+  color: var(--color-bone);
+}
+
+.message-thread__sender {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  opacity: 0.7;
+}
+
+.message-thread__bubble p {
+  font-size: 0.9rem;
+  margin: 4px 0 6px;
+}
+
+.message-thread__time {
+  font-size: 0.68rem;
+  opacity: 0.6;
+}
+
+.message-thread__composer {
+  display: flex;
+  gap: 10px;
+  padding: 14px;
+  border-top: 1px solid var(--color-border);
+}
+
+.message-thread__composer input {
+  flex: 1;
+  padding: 11px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-linen);
+}
+
+.message-thread__composer button {
+  background: var(--color-clay);
+  color: var(--color-bone);
+  border: none;
+  padding: 0 22px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.message-thread__composer button:hover {
+  background: #8f5e40;
+}
+
+.message-thread__composer button:disabled {
+  opacity: 0.6;
+}
